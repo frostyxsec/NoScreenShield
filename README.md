@@ -1,6 +1,7 @@
 # No Screen Shield
 
 No Screen Shield removes iOS restrictions that block screenshots and screen recording of apps that opt out of capture. It is always-on: there is no preferences bundle, no toggle, and no menu. Once installed it is active everywhere for the user.
+<a "Reference" href="https://github.com/Kyle-Ye/ScreenShieldKit">
 
 The package identifier is `com.frostynxth.noscreenshield`.
 
