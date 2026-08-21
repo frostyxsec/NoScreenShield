@@ -1,0 +1,9 @@
+Package: com.frostynxth.noscreenshield
+Name: No Screen Shield
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Remove ScreenShieldKit, bypass Screenshot & Screen Record restriction
+Maintainer: Frostynxth
+Author: Frostynxth
+Section: Tweaks
+Depends: firmware (>= 14.0)
